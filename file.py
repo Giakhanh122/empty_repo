@@ -1,2 +1,5 @@
-print("hello world!")
-print("aaaaa")
+# array
+
+import array
+color = ["blue" , "red", "orange", "yellow"]
+print(*color)
